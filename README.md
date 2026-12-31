@@ -15,6 +15,7 @@
 
 </div>
  <br/>
+ <br/>
 
 <div align="center">
   <!-- <img
@@ -31,7 +32,7 @@
 
 </div>
 
-
+<br/>
 
  
 <h2 align="left">👨‍💻 About Me</h2>
