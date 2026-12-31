@@ -37,8 +37,9 @@
 
  
 <h2 align="left">👨‍💻 About Me</h2>
-
-Passionate Web Developer focused on building modern, responsive, and user-friendly web applications. I enjoy transforming ideas into functional digital experiences and continuously improving my skills through real-world projects and learning new technologies.
+<p align="justify">
+I’m a CSE student and Web Developer who enjoys building modern, responsive, and user-friendly web applications. I mainly work with JavaScript, TypeScript, React.js, Next.js, and Node.js, and I’m always looking for ways to improve my development skills and write better, cleaner code. I love turning ideas into real-world projects, exploring how things work behind the scenes, and finding solutions to different problems through coding. I’m a lifelong learner who enjoys spending my free time learning new things, exploring emerging technologies, and discovering better ways to build and create. I believe every project is an opportunity to learn something new, gain practical experience, and grow as a developer. My goal is to keep challenging myself, improve with every step, and build meaningful digital experiences that are useful, enjoyable, and make a positive difference.
+  </p>
 
 🚀 Key Skills & Highlights
 
