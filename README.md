@@ -1,12 +1,14 @@
 
 
 
-<a href="https://github.com/sm-mazharul-islam">
+<!-- <a href="https://github.com/sm-mazharul-islam">
   <img src="https://komarev.com/ghpvc/?username=sm-mazharul-islam&label=Profile+Views&style=for-the-badge&color=06b6d4" align="left" />
-</a>
+</a> -->
 
 
-
+<div>
+  <img src="https://github-profile-metrics-two.vercel.app/api/profile-views" align="left" />
+</div>
 
 <div align="center">
 <img src="https://github-profile-metrics-two.vercel.app/api/tech-banner" width="100%" />
