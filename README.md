@@ -14,20 +14,24 @@
 <!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a8a,100:06b6d4&text=S.M%20Mazharul%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20•%20smmazharulislam26@gmail.com&descAlignY=58"/> -->
 
 </div>
- 
-
-
-
+ <br/>
 
 <div align="center">
-  <img
+  <!-- <img
     width="100%"
     src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=38&pause=1500&color=4ADEDD&center=true&vCenter=true&width=1000&lines=Building+Things+for+the+Web+🌐;Open+Source+Enthusiast+🚀;MERN+Stack+Developer+💻"
     alt="Typing SVG"
-  />
+  /> -->
+  
+<img
+  width="100%"
+  src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=38&pause=1500&color=4ADEDD&center=true&vCenter=true&width=1000&lines=Building+Things+for+the+Web+%F0%9F%8C%90;Open+Source+Enthusiast+%F0%9F%9A%80;MERN+Stack+Developer+%F0%9F%92%BB"
+  alt="Typing SVG"
+/>
+
 </div>
 
-<br/>
+
 
  
 <h2 align="left">👨‍💻 About Me</h2>
