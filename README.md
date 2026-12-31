@@ -16,7 +16,7 @@
 <!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a8a,100:06b6d4&text=S.M%20Mazharul%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20•%20smmazharulislam26@gmail.com&descAlignY=58"/> -->
 
 </div>
-
+<br/>
 
 <div align="center">
   <!-- <img
@@ -51,7 +51,7 @@ I’m a CSE student and Web Developer who enjoys building modern, responsive, an
 - Strong willingness to learn new technologies
 - REST API integration and data handling
 
-<br/>
+
 
 
 
