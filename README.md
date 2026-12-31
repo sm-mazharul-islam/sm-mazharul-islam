@@ -168,9 +168,9 @@ Passionate Web Developer focused on building modern, responsive, and user-friend
 
 </div>
 
+<img src="https://github-profile-metrics-two.vercel.app/api/quote"/>
 
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight) -->
 </div>
 
 <p align="center">
