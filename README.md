@@ -8,10 +8,10 @@
 
 
 
-
 <div align="center">
+<img src="https://github-profile-metrics-two.vercel.app/api/tech-banner" width="100%" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a8a,100:06b6d4&text=S.M%20Mazharul%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20•%20smmazharulislam26@gmail.com&descAlignY=58"/>
+<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a8a,100:06b6d4&text=S.M%20Mazharul%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20•%20smmazharulislam26@gmail.com&descAlignY=58"/> -->
 
 </div>
  
@@ -179,4 +179,5 @@ Passionate Web Developer focused on building modern, responsive, and user-friend
 
 
 ###
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f172a,50:1e3a8a,100:06b6d4"/>
+<img src="https://github-profile-metrics-two.vercel.app/api/tech-footer"/>
+<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f172a,50:1e3a8a,100:06b6d4"/> -->
